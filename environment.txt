@@ -1,0 +1,6 @@
+Python: 3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]
+OS: Linux-6.6.159+-x86_64-with-glibc2.39
+CPU cores: 2
+NumPy: 2.4.6
+Records: 1000209
+Unique movies: 3706
